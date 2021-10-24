@@ -1,0 +1,1 @@
+This is the TJUAV GroundStation, a comprehensive server and client designed for the AUVSI SUAS Competition. It is capable of communicating with the AUVSI SUAS Interoperability Server (Interop) and the UAV (via MAVlink). It also contains a user-friendly interface designed to monitor the UAV, Telemetry Data, Objects, Flight Plan, Antenna, and more!
